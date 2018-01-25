@@ -1,1 +1,1 @@
-(Link)[http://spiegel.de]
+<http://spiegel.de>
